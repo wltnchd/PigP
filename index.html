@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🔔 Merry Christmas 🔔</h1>
+  <p>풍뎅이는 선물이 갖고 싶어</p>
+
+  <div id="gameArea">
+   <div id="santa" style="display:none;"></div>
+   <div id="beetle" style="display:none;"></div>
+
+    <!-- 점수 HUD -->
+    <div id="scoreHud">🎁 <span id="score">0</span> / 100</div>
+
+    <!-- 결과 오버레이 -->
+    <div id="clearMessage" style="display:none;">
+      <div id="resultText"></div>
+
+      <!-- 실패: 재도전 / 방법 -->
+      <button id="restartBtn" class="game-btn" style="display:none;">재도전</button>
+      <button id="helpBtn" class="game-btn" style="display:none;">징글벨</button>
+    </div>
+
+    <!-- ✅ 시작(설명) 화면 -->
+    <div id="startScreen">
+      </p>
+      <h2>🎁 게임 방법 🎁</h2>
+       </p>     
+       <p>
+        방향키 ← → 로 풍뎅이를 움직여<br>
+        하늘에서 떨어지는 선물을 받으세요!
+      </p>
+      
+      </p>     
+      <p class="boldLine">⭐풍월량의 몸무게 만큼 선물을 모으면 성공⭐</p>
+      </p>
+
+      <button id="startBtn" class="game-btn">게임 시작</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
